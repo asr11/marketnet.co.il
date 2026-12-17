@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mn/quote-modal",
+  "title": "מודאל הצעת מחיר מהירה (מרקט נט)",
+  "category": "widgets",
+  "icon": "cart",
+  "description": "חלון <dialog> מהיר לבדיקת מלאי או הצעת מחיר מרוכזת.",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "בדיקת מלאי / הצעת מחיר מרוכזת — מרקט נט"
+    }
+  },
+  "editorScript": "file:./editor.js",
+  "render": "file:./render.php"
+}

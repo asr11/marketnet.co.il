@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "asset": "marketnet.co.il",
+  "generated_at": "2026-12-17",
+  "epistemic_doctrine": "EEUMA (OBSERVED / POLICY / CLAIM) — HUB Sovereign Shield",
+  "authority_hierarchy": [
+    { "rank": 1, "layer": "OBSERVED", "source": "רשם החברות + הסכם שותפות עסקית רשמי (Drive)" },
+    { "rank": 2, "layer": "OBSERVED", "source": "צילום מצב חי 17.12.2026 (Cloudflare DNS Zone 58071eefeae19aa398b491aca1206098 + marketnet.e-shop6.co.il)" },
+    { "rank": 3, "layer": "OBSERVED", "source": "תיקיית נכס רשמית ב-Google Drive (Basic marketnet.xlsx + טמפלייט טמבוריות.csv)" },
+    { "rank": 4, "layer": "POLICY", "source": "הנחיית יו\"ר 17.12.2026 + HUB Sovereign Shield (בנייה מאפס ב-WP 7.x FSE + WooCommerce-Ready)" },
+    { "rank": 5, "layer": "CLAIM", "source": "הזיות / מספרי טלפון פרטיים / מחירי דמו / סביבת e-shop ישנה (אסור בפרודקשן — exit 1)" }
+  ],
+  "verified_entities": {
+    "brand_he": "מרקט נט",
+    "brand_en": "MarketNet",
+    "domain": "marketnet.co.il",
+    "canonical_url": "https://marketnet.co.il",
+    "digital_operator_he": "האב מערכות מתקדמות בע\"מ",
+    "digital_operator_en": "HUB Advanced Systems Ltd.",
+    "company_id": "516263779",
+    "registrar": "InterSpace / Internic",
+    "dns_provider": "Cloudflare (cruz.ns.cloudflare.com, jack.ns.cloudflare.com)",
+    "cloudflare_zone_id": "58071eefeae19aa398b491aca1206098",
+    "mail_provider": "Hostinger (mx1.hostinger.com, mx2.hostinger.com)",
+    "catalog_departments_observed": [
+      "כלי עבודה וציוד טכני",
+      "תאורה וחשמל",
+      "צבע, דבקים ותחזוקה",
+      "אינסטלציה ואמבטיה",
+      "הכל לבית, למטבח ולניקיון",
+      "גינה, מרפסת, קמפינג ורכב"
+    ]
+  },
+  "policy_rules": {
+    "allowed_public_phones": {
+      "layer": "OBSERVED",
+      "strict_zero_phones": false,
+      "rule": ["072-3951709"],
+      "notes": "מספר PayCall עסקי מאומת בלבד (נצפה גם ב-marketnet.e-shop6.co.il וגם ב-Basic marketnet.xlsx). כל מספר טלפון אחר חסום (exit 1)."
+    },
+    "allowed_public_emails": {
+      "layer": "OBSERVED",
+      "rule": ["office@marketnet.co.il"],
+      "notes": "דוא\"ל עסקי רשמי מאומת בלבד (נצפה ב-marketnet.e-shop6.co.il וב-Basic marketnet.xlsx; MX מוגדר ב-Hostinger)."
+    },
+    "mandatory_legal_footer_tokens": [
+      "האב מערכות מתקדמות בע\"מ",
+      "516263779",
+      "office@marketnet.co.il",
+      "072-3951709",
+      "ו/או",
+      "ט.ל.ח"
+    ],
+    "theme_slug": "marketnet-2030",
+    "plugin_slug": "marketnet-sovereign",
+    "architecture": "WordPress 7.x Clean-Core FSE (100% WYSIWYG core blocks + 5 dynamic apiVersion 3 blocks + optional WooCommerce integration)"
+  },
+  "claim_quarantine_and_denylist": {
+    "forbidden_public_phrases": [
+      { "pattern_or_value": "e-shop6.co.il", "reason": "Legacy staging URL must never leak to production" },
+      { "pattern_or_value": "marketnetcoil@gmail.com", "reason": "Internal workspace Gmail must never appear publicly" },
+      { "pattern_or_value": "name@email.com", "reason": "Placeholder email from legacy e-shop" },
+      { "pattern_or_value": "054-9031422", "reason": "Private mobile number quarantined from public site" },
+      { "pattern_or_value": "058-788-5729", "reason": "Third-party vendor contact quarantined from public site" },
+      { "pattern_or_value": "08-9366633", "reason": "Third-party vendor contact quarantined from public site" },
+      { "pattern_or_value": "052-7777817", "reason": "Private phone quarantined from public site" },
+      { "pattern_or_value": "ייעוץ חינם", "reason": "HUB Sovereign Shield forbidden legal promise" },
+      { "pattern_or_value": "המחיר הזול בארץ", "reason": "Unverified comparative advertising claim" },
+      { "pattern_or_value": "long-sleeve-tee", "reason": "WooCommerce demo slug" },
+      { "pattern_or_value": "hoodie-with-zipper", "reason": "WooCommerce demo slug" },
+      { "pattern_or_value": "v-neck-t-shirt", "reason": "WooCommerce demo slug" }
+    ]
+  }
+}

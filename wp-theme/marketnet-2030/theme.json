@@ -1,0 +1,97 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1180px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "primary",
+          "color": "#0F2942",
+          "name": "כחול תעשייתי (Primary)"
+        },
+        {
+          "slug": "primary-dark",
+          "color": "#091B2E",
+          "name": "כחול עמוק"
+        },
+        {
+          "slug": "accent",
+          "color": "#B43B08",
+          "name": "כתום סדנה (Accent)"
+        },
+        {
+          "slug": "teal",
+          "color": "#0F766E",
+          "name": "טורקיז אמון (Teal)"
+        },
+        {
+          "slug": "surface",
+          "color": "#F8FAFC",
+          "name": "רקע בהיר"
+        },
+        {
+          "slug": "surface-alt",
+          "color": "#F1F5F9",
+          "name": "רקע משני"
+        },
+        {
+          "slug": "ink",
+          "color": "#0F172A",
+          "name": "טקסט ראשי"
+        },
+        {
+          "slug": "muted",
+          "color": "#475569",
+          "name": "טקסט משני"
+        },
+        {
+          "slug": "white",
+          "color": "#FFFFFF",
+          "name": "לבן"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'Heebo', system-ui, sans-serif",
+          "name": "Heebo",
+          "slug": "heebo"
+        },
+        {
+          "fontFamily": "'Rubik', 'Heebo', system-ui, sans-serif",
+          "name": "Rubik",
+          "slug": "rubik"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#F8FAFC",
+      "text": "#0F172A"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--heebo)",
+      "fontSize": "16px",
+      "lineHeight": "1.65"
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "כותרת עליונה — מרקט נט",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "כותרת תחתונה — מרקט נט",
+      "area": "footer"
+    }
+  ]
+}

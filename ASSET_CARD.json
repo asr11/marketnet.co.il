@@ -1,0 +1,37 @@
+{
+  "asset_id": "marketnet.co.il",
+  "display_name": "מרקט נט — MarketNet",
+  "tagline": "ציוד טכני, כלי עבודה, תאורה, חשמל והכל לבית ולגינה באונליין",
+  "owner_operator": "האב מערכות מתקדמות בע\"מ (HUB Advanced Systems Ltd., ח.פ. 516263779)",
+  "domain": "marketnet.co.il",
+  "canonical_url": "https://marketnet.co.il",
+  "github_repo": "asr11/marketnet.co.il",
+  "cms": "WordPress 7.x Clean-Core FSE (WooCommerce-Ready)",
+  "theme": "marketnet-2030 v1.0.0",
+  "plugin": "marketnet-sovereign v1.0.0",
+  "public_contact": {
+    "email": "office@marketnet.co.il",
+    "phone": "072-3951709"
+  },
+  "brand_tokens": {
+    "primary": "#0F2942",
+    "primary_dark": "#091B2E",
+    "accent": "#B43B08",
+    "accent_hover": "#9A3412",
+    "teal": "#0F766E",
+    "surface": "#F8FAFC",
+    "surface_alt": "#F1F5F9",
+    "ink": "#0F172A",
+    "ink_muted": "#475569",
+    "fonts": ["Rubik", "Heebo"]
+  },
+  "pages_count": 14,
+  "qa_gates": [
+    "Gate 1: HUB Sovereign Shield (audit_vibe_coding.py)",
+    "Gate 2: W3C Nu HTML5 Validator (vnu.jar)",
+    "Gate 3: Real Gutenberg Block & Site Editor Audit (Playwright)",
+    "Gate 4: axe-core 4 WCAG 2.1 AA / IS-5568",
+    "Gate 5: Playwright RTL Multi-Viewport Crawl (390x844 + 1366x900)",
+    "Gate 6: Lighthouse 12 + Security Headers + Golden Verification"
+  ]
+}

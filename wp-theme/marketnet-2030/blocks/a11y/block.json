@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mn/a11y",
+  "title": "כלי נגישות ת״י 5568 (מרקט נט)",
+  "category": "widgets",
+  "icon": "universal-access-alt",
+  "description": "תפריט נגישות נייטיבי ת״י 5568 AA ללא תוספים חיצוניים.",
+  "attributes": {
+    "buttonLabel": {
+      "type": "string",
+      "default": "נגישות"
+    }
+  },
+  "editorScript": "file:./editor.js",
+  "render": "file:./render.php"
+}

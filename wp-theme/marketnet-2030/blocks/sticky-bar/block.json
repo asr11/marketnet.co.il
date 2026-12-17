@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mn/sticky-bar",
+  "title": "סרגל פעולה מהיר לנייד (מרקט נט)",
+  "category": "widgets",
+  "icon": "smartphone",
+  "description": "סרגל תחתון דביק למובייל (קטלוג, חיוג 072-3951709 והצעת מחיר).",
+  "attributes": {
+    "catalogLabel": {
+      "type": "string",
+      "default": "קטלוג"
+    },
+    "callLabel": {
+      "type": "string",
+      "default": "חיוג מהיר"
+    },
+    "quoteLabel": {
+      "type": "string",
+      "default": "הצעת מחיר"
+    }
+  },
+  "editorScript": "file:./editor.js",
+  "render": "file:./render.php"
+}

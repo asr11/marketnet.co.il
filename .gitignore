@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+inventory/wp_backup/
+*.log
+.env
+node_modules/
+/tmp/

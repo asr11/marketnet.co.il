@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "home",
+    "title": "מרקט נט — ציוד טכני, כלי עבודה, תאורה והכל לבית",
+    "is_front": true,
+    "file": "home.blocks.html"
+  },
+  {
+    "slug": "catalog",
+    "title": "קטלוג המחלקות המלא — מרקט נט",
+    "is_front": false,
+    "file": "catalog.blocks.html"
+  },
+  {
+    "slug": "tools-hardware",
+    "title": "כלי עבודה וציוד טכני — מרקט נט",
+    "is_front": false,
+    "file": "tools-hardware.blocks.html"
+  },
+  {
+    "slug": "lighting-electrical",
+    "title": "תאורה ומוצרי חשמל — מרקט נט",
+    "is_front": false,
+    "file": "lighting-electrical.blocks.html"
+  },
+  {
+    "slug": "paint-maintenance",
+    "title": "צבע, דבקים ותחזוקה — מרקט נט",
+    "is_front": false,
+    "file": "paint-maintenance.blocks.html"
+  },
+  {
+    "slug": "plumbing-home",
+    "title": "אינסטלציה, אמבטיה, מטבח וניקיון — מרקט נט",
+    "is_front": false,
+    "file": "plumbing-home.blocks.html"
+  },
+  {
+    "slug": "garden-camping-auto",
+    "title": "גינון, קמפינג ואביזרים לרכב — מרקט נט",
+    "is_front": false,
+    "file": "garden-camping-auto.blocks.html"
+  },
+  {
+    "slug": "b2b-wholesale",
+    "title": "רכש לעסקים, קבלנים וטמבוריות (B2B) — מרקט נט",
+    "is_front": false,
+    "file": "b2b-wholesale.blocks.html"
+  },
+  {
+    "slug": "shipping-returns",
+    "title": "משלוחים, החזרות וביטול עסקה — מרקט נט",
+    "is_front": false,
+    "file": "shipping-returns.blocks.html"
+  },
+  {
+    "slug": "about",
+    "title": "אודות מרקט נט — marketnet.co.il",
+    "is_front": false,
+    "file": "about.blocks.html"
+  },
+  {
+    "slug": "contact",
+    "title": "יצירת קשר ושירות לקוחות — מרקט נט",
+    "is_front": false,
+    "file": "contact.blocks.html"
+  },
+  {
+    "slug": "privacy-policy",
+    "title": "מדיניות פרטיות (תיקון 13) — מרקט נט",
+    "is_front": false,
+    "file": "privacy-policy.blocks.html"
+  },
+  {
+    "slug": "terms-and-conditions",
+    "title": "תקנון האתר ותנאי שימוש — מרקט נט",
+    "is_front": false,
+    "file": "terms-and-conditions.blocks.html"
+  },
+  {
+    "slug": "accessibility",
+    "title": "הצהרת נגישות (ת״י 5568 AA) — מרקט נט",
+    "is_front": false,
+    "file": "accessibility.blocks.html"
+  }
+]
